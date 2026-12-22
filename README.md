@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shishir008/Data-Structure-ALGO/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shishir008/Data-Structure-ALGO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -37,8 +38,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/shishir008/Data-Structure-ALGO/tree/master/0011-container-with-most-water) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shishir008/Data-Structure-ALGO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/shishir008/Data-Structure-ALGO/tree/master/3360-stone-removal-game) |
+## Hash Table
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shishir008/Data-Structure-ALGO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shishir008/Data-Structure-ALGO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shishir008/Data-Structure-ALGO/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
